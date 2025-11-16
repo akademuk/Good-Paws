@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Стань волонтером притулку Добрі Лапки. Допомагай тваринам знаходити дім.">
+    <title>Волонтерам - Добрі Лапки</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" class="logo-icon">
+                    <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <path d="M15 18 Q20 15 25 18" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="16" cy="16" r="2" fill="currentColor"/>
+                    <circle cx="24" cy="16" r="2" fill="currentColor"/>
+                    <path d="M12 25 Q20 28 28 25" fill="none" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <span class="logo-text">Добрі Лапки</span>
+            </a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Головна</a>
+                <a href="adopt.html" class="nav-link">Всиновити</a>
+                <a href="about.html" class="nav-link">Про нас</a>
+                <a href="volunteer.html" class="nav-link active">Волонтерам</a>
+                <a href="donate.html" class="nav-link">Донати</a>
+            </div>
+            <a href="donate.html" class="btn btn-primary">Допомогти</a>
+            <button class="burger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Volunteer Hero -->
+    <section class="volunteer-hero section">
+        <div class="container">
+            <div class="volunteer-hero-content">
+                <div class="hero-text-side">
+                    <h1 class="page-title">Стань частиною команди</h1>
+                    <p class="large-text">Волонтерство — це не просто допомога тваринам. Це спосіб змінити світ і знайти справжній сенс.</p>
+                    <a href="#volunteer-form" class="btn btn-large btn-primary">Подати заявку</a>
+                </div>
+                <div class="hero-image-side">
+                    <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=700" alt="Волонтери з тваринами">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Volunteer -->
+    <section class="why-volunteer section light-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Чому це важливо</span>
+                <h2 class="section-title">Волонтери — серце притулку</h2>
+                <p class="section-description">Без волонтерів ми не змогли б рятувати стільки життів</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48">
+                            <path d="M24 40 C24 40 8 28 8 16 C8 8 12 4 18 4 C21 4 23 6 24 8 C25 6 27 4 30 4 C36 4 40 8 40 16 C40 28 24 40 24 40 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Рятуй життя</h3>
+                    <p>Кожна година, яку ти приділяєш тваринам, рятує чиєсь життя і дає надію на щастя.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48">
+                            <circle cx="24" cy="16" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 40 Q12 28 24 28 Q36 28 36 40" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="20" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="36" cy="20" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Знайди друзів</h3>
+                    <p>Приєднайся до спільноти добрих людей, які поділяють твої цінності.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48">
+                            <path d="M12 20 L20 12 L28 20 L36 12" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 32 L20 24 L28 32 L36 24" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Розвивайся</h3>
+                    <p>Отримай досвід догляду за тваринами, комунікації та організаційних навичок.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48">
+                            <circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 12 L24 24 L32 28" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Гнучкий графік</h3>
+                    <p>Ти сам обираєш, скільки часу і коли можеш приділяти волонтерству.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Процес</span>
+                <h2 class="section-title">Як це працює</h2>
+            </div>
+
+            <div class="steps-timeline">
+                <div class="step-item">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Залиш заявку</h3>
+                        <p>Заповни просту форму на цій сторінці. Розкажи про себе і свої інтереси.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Познайомся з командою</h3>
+                        <p>Ми зв'яжемося з тобою протягом 2 днів. Запросимо на екскурсію по притулку.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Пройди інструктаж</h3>
+                        <p>Навчимо тебе основам догляду за тваринами та правилам безпеки.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Почни допомагати</h3>
+                        <p>Обери зручний графік і почни змінювати життя тварин вже цього тижня!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Types -->
+    <section class="volunteer-types section light-section">
+        <div class="container">
+            <div class="section-header centered">
+                <h2 class="section-title">Чим можна допомагати</h2>
+                <p class="section-description">Обери напрямок, який тобі найбільше до душі</p>
+            </div>
+
+            <div class="types-grid">
+                <div class="type-card">
+                    <div class="type-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="26" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 28 Q30 25 40 28" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="24" cy="26" r="2" fill="currentColor"/>
+                            <circle cx="36" cy="26" r="2" fill="currentColor"/>
+                            <path d="M16 35 Q30 40 44 35" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Догляд за тваринами</h3>
+                    <p>Годування, прогулянки, ігри, догляд за шерстю. Найбільш затребувана допомога.</p>
+                    <ul class="type-details">
+                        <li>2-3 години на тиждень</li>
+                        <li>Без спеціальних навичок</li>
+                        <li>Найпопулярніший напрямок</li>
+                    </ul>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <rect x="10" y="20" width="40" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="30" cy="35" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <rect x="20" y="10" width="20" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Фотографія</h3>
+                    <p>Створюй емоційні портрети тварин, які допомагають їм швидше знайти дім.</p>
+                    <ul class="type-details">
+                        <li>Гнучкий графік</li>
+                        <li>Потрібні навички фото</li>
+                        <li>Власне обладнання</li>
+                    </ul>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <rect x="10" y="15" width="40" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M15 15 L15 10 L30 5 L45 10 L45 15" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="25" cy="28" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="35" cy="28" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Адміністративна допомога</h3>
+                    <p>Робота з документами, обробка заявок на всиновлення, комунікація з усиновителями.</p>
+                    <ul class="type-details">
+                        <li>Віддалена робота можлива</li>
+                        <li>Базові комп'ютерні навички</li>
+                        <li>4-5 годин на тиждень</li>
+                    </ul>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <path d="M10 40 L30 15 L50 40 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <rect x="22" y="32" width="16" height="8" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Транспортування</h3>
+                    <p>Допомога у перевезенні тварин до ветклініки або нового дому.</p>
+                    <ul class="type-details">
+                        <li>Власний автомобіль</li>
+                        <li>За викликом</li>
+                        <li>Гнучкий графік</li>
+                    </ul>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="20" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 30 L28 38 L40 22" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Організація подій</h3>
+                    <p>Допомога у проведенні благодійних акцій, днів відкритих дверей та фестивалів.</p>
+                    <ul class="type-details">
+                        <li>Креативний підхід</li>
+                        <li>Організаторські навички</li>
+                        <li>За планом заходів</li>
+                    </ul>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <rect x="12" y="12" width="36" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M22 5 L22 12 M30 5 L30 12 M38 5 L38 12" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 20 L48 20" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Тимчасовий будинок</h3>
+                    <p>Візьми тваринку до себе додому на період пошуку постійної сім'ї.</p>
+                    <ul class="type-details">
+                        <li>Власне житло</li>
+                        <li>Від 2 тижнів до 3 місяців</li>
+                        <li>Корм надається</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials from Volunteers -->
+    <section class="volunteer-testimonials section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Відгуки</span>
+                <h2 class="section-title">Історії наших волонтерів</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card-big">
+                    <div class="testimonial-author-top">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=300" alt="Тетяна">
+                        <div>
+                            <h4>Тетяна, 28 років</h4>
+                            <p>Волонтерка 2 роки</p>
+                        </div>
+                    </div>
+                    <p>"Волонтерство в Добрих Лапках дало мені сенс життя. Кожна субота — це день, коли я знаю, що роблю щось справді важливе. Тварини подарували мені стільки любові, скільки я ніколи не могла собі уявити."</p>
+                </div>
+
+                <div class="testimonial-card-big">
+                    <div class="testimonial-author-top">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300" alt="Максим">
+                        <div>
+                            <h4>Максим, 35 років</h4>
+                            <p>Волонтер 1 рік</p>
+                        </div>
+                    </div>
+                    <p>"Я фотограф, і почав волонтерити, щоб допомогти тваринам знайти дім швидше. Це найкраще рішення в моєму житті. Бачити, як твої фото допомагають — безцінно."</p>
+                </div>
+
+                <div class="testimonial-card-big">
+                    <div class="testimonial-author-top">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300" alt="Ольга">
+                        <div>
+                            <h4>Ольга, 42 роки</h4>
+                            <p>Волонтерка 3 роки</p>
+                        </div>
+                    </div>
+                    <p>"Я надаю тимчасовий будинок тваринам. За 3 роки через мій дім пройшло 18 котиків та собак. Кожен знайшов свою сім'ю. Це найтепліший досвід у моєму житті."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Form -->
+    <section id="volunteer-form" class="volunteer-form-section section light-section">
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="form-intro">
+                    <h2>Готовий приєднатися?</h2>
+                    <p>Заповни форму, і ми зв'яжемося з тобою найближчим часом. Разом ми зробимо світ кращим!</p>
+                    
+                    <div class="form-benefits">
+                        <div class="form-benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12 L11 15 L16 9" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <span>Безкоштовне навчання</span>
+                        </div>
+                        <div class="form-benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12 L11 15 L16 9" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <span>Гнучкий графік</span>
+                        </div>
+                        <div class="form-benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12 L11 15 L16 9" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <span>Дружня команда</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="volunteer-form-card">
+                    <div class="form-group">
+                        <label>Ваше ім'я *</label>
+                        <input type="text" class="form-input" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Телефон *</label>
+                            <input type="tel" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Вік</label>
+                        <input type="number" class="form-input" min="16">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Чим хочеш допомагати? *</label>
+                        <select class="form-input" required>
+                            <option value="">Обери напрямок</option>
+                            <option>Догляд за тваринами</option>
+                            <option>Фотографія</option>
+                            <option>Адміністративна допомога</option>
+                            <option>Транспортування</option>
+                            <option>Організація подій</option>
+                            <option>Тимчасовий будинок</option>
+                            <option>Інше</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Скільки часу готовий приділяти? *</label>
+                        <select class="form-input" required>
+                            <option value="">Обери варіант</option>
+                            <option>2-3 години на тиждень</option>
+                            <option>4-6 годин на тиждень</option>
+                            <option>Вихідні дні</option>
+                            <option>За викликом (гнучкий графік)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Чи є досвід з тваринами?</label>
+                        <textarea class="form-input" rows="3" placeholder="Розкажи, чи доглядав(ла) ти за тваринами раніше"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Розкажи про себе</label>
+                        <textarea class="form-input" rows="4" placeholder="Чому хочеш стати волонтером? Які у тебе інтереси?"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="form-checkbox" required>
+                            Я погоджуюсь з <a href="#">політикою конфіденційності</a>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large btn-full">Відправити заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section section">
+        <div class="container">
+            <div class="section-header centered">
+                <h2 class="section-title">Часті питання</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Скільки часу потрібно приділяти волонтерству?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" class="faq-icon">
+                            <path d="M6 9 L12 15 L18 9" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Мінімум — 2-3 години на тиждень. Але ти сам обираєш зручний графік. Можна приходити раз на тиждень, кілька разів або за викликом.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Чи потрібен досвід роботи з тваринами?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" class="faq-icon">
+                            <path d="M6 9 L12 15 L18 9" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ні, досвід не обов'язковий. Ми навчимо тебе всьому необхідному на безкоштовному інструктажі.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Чи можу я волонтерити, якщо мені менше 18?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" class="faq-icon">
+                            <path d="M6 9 L12 15 L18 9" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Так, ми приймаємо волонтерів з 16 років. Якщо тобі менше 18, потрібна згода батьків.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Чи є волонтерство віддаленим?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" class="faq-icon">
+                            <path d="M6 9 L12 15 L18 9" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Так, деякі напрямки (адміністративна допомога, SMM, дизайн) можна виконувати віддалено.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Що потрібно мати з собою?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" class="faq-icon">
+                            <path d="M6 9 L12 15 L18 9" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Зручний одяг, який не шкода забруднити, та хороший настрій! Всі необхідні матеріали ми надамо.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="index.html" class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" class="logo-icon">
+                            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M15 18 Q20 15 25 18" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="16" cy="16" r="2" fill="currentColor"/>
+                            <circle cx="24" cy="16" r="2" fill="currentColor"/>
+                            <path d="M12 25 Q20 28 28 25" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span>Добрі Лапки</span>
+                    </a>
+                    <p class="footer-text">Рятуємо життя тварин і знаходимо їм справжню любов</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Навігація</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="adopt.html">Всиновити</a></li>
+                        <li><a href="about.html">Про нас</a></li>
+                        <li><a href="volunteer.html">Волонтерам</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Допомога</h4>
+                    <ul class="footer-links">
+                        <li><a href="donate.html">Донати</a></li>
+                        <li><a href="#">Звіти</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Контакти</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Підпишіться</h4>
+                    <p class="footer-text">Отримуйте новини про наших тварин</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Ваш email" required>
+                        <button type="submit" class="newsletter-btn">→</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Добрі Лапки. Всі права захищено.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Політика конфіденційності</a>
+                    <a href="#">Умови використання</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Притулок Добрі Лапки - рятуємо тварин, знаходимо їм нові домівки. Всинови тваринку або підтримай притулок донатом.">
+    <title>Добрі Лапки - Притулок для тварин | Всинови друга</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" class="logo-icon">
+                    <ellipse cx="20" cy="28" rx="8" ry="9" fill="currentColor"/>
+                    <ellipse cx="10" cy="15" rx="4.5" ry="6" transform="rotate(-25 10 15)" fill="currentColor"/>
+                    <ellipse cx="30" cy="15" rx="4.5" ry="6" transform="rotate(25 30 15)" fill="currentColor"/>
+                    <ellipse cx="6" cy="23" rx="4" ry="5.5" transform="rotate(-40 6 23)" fill="currentColor"/>
+                    <ellipse cx="34" cy="23" rx="4" ry="5.5" transform="rotate(40 34 23)" fill="currentColor"/>
+                </svg>
+                <span class="logo-text">Добрі Лапки</span>
+            </a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Головна</a>
+                <a href="adopt.html" class="nav-link">Всиновити</a>
+                <a href="about.html" class="nav-link">Про нас</a>
+                <a href="volunteer.html" class="nav-link">Волонтерам</a>
+                <a href="donate.html" class="nav-link">Донати</a>
+            </div>
+            <a href="donate.html" class="btn btn-primary">Допомогти</a>
+            <button class="burger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1600" alt="Щаслива врятована тваринка" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Кожна лапка<br>заслуговує на дім</h1>
+                <p class="hero-subtitle">Ми рятуємо життя тварин і допомагаємо їм знайти справжню любов</p>
+                <div class="hero-buttons">
+                    <a href="adopt.html" class="btn btn-large btn-primary">Знайти друга</a>
+                    <a href="donate.html" class="btn btn-large btn-secondary">Підтримати</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">347+</span>
+                    <span class="stat-label">врятовано</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">89%</span>
+                    <span class="stat-label">знайшли дім</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Прокрути вниз</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 5L12 19M12 19L7 14M12 19L17 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Про нас</span>
+                <h2 class="section-title">Наша місія</h2>
+            </div>
+            <div class="mission-content">
+                <div class="mission-text">
+                    <p class="large-text">"Добрі Лапки" — це не просто притулок. Це місце, де кожна тваринка отримує другий шанс на щастя.</p>
+                    <p>Ми рятуємо безпритульних, лікуємо, реабілітуємо та знаходимо їм люблячі сім'ї. Наша мета — світ, де кожна тварина має дім і турботу.</p>
+                    
+                    <div class="mission-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <ellipse cx="24" cy="34" rx="9" ry="10" fill="currentColor"/>
+                                    <ellipse cx="14" cy="20" rx="5" ry="6.5" transform="rotate(-25 14 20)" fill="currentColor"/>
+                                    <ellipse cx="34" cy="20" rx="5" ry="6.5" transform="rotate(25 34 20)" fill="currentColor"/>
+                                    <ellipse cx="10" cy="27" rx="4.5" ry="6" transform="rotate(-40 10 27)" fill="currentColor"/>
+                                    <ellipse cx="38" cy="27" rx="4.5" ry="6" transform="rotate(40 38 27)" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Рятуємо життя</h4>
+                                <p>Забираємо з вулиць та надаємо медичну допомогу</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <path d="M24 42C24 42 8 32 8 20C8 14 12 10 17 10C20 10 22.5 11.5 24 14C25.5 11.5 28 10 31 10C36 10 40 14 40 20C40 32 24 42 24 42Z" fill="currentColor"/>
+                                    <path d="M24 42C24 42 8 32 8 20C8 14 12 10 17 10C20 10 22.5 11.5 24 14C25.5 11.5 28 10 31 10C36 10 40 14 40 20C40 32 24 42 24 42Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Знаходимо сім'ї</h4>
+                                <p>Допомагаємо знайти люблячу родину</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <rect x="8" y="16" width="32" height="26" rx="3" fill="currentColor"/>
+                                    <path d="M16 16V12C16 8 18 6 24 6C30 6 32 8 32 12V16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                                    <path d="M18 28L22 32L30 24" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="24" cy="10" r="2" fill="white"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Дбаємо про здоров'я</h4>
+                                <p>Повний ветеринарний догляд та реабілітація</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="btn btn-outline">Дізнатись більше</a>
+                </div>
+                <div class="mission-images">
+                    <div class="image-card image-card-1">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500" alt="Тварини в притулку">
+                    </div>
+                    <div class="image-card image-card-2">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500" alt="Догляд за тваринами">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Pets Section -->
+    <section class="featured-pets section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Всиновлення</span>
+                <h2 class="section-title">Вони чекають на тебе</h2>
+                <p class="section-description">Познайомся з тими, хто вже готовий подарувати тобі свою любов</p>
+            </div>
+            <div class="pets-grid">
+                <article class="pet-card">
+                    <div class="pet-image">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Бублик - пес">
+                        <span class="pet-badge">Готовий до адопції</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Бублик</h3>
+                        <div class="pet-meta">
+                            <span class="pet-type">Пес</span>
+                            <span class="pet-age">2 роки</span>
+                        </div>
+                        <p class="pet-description">Енергійний і вірний друг, обожнює прогулянки та ігри</p>
+                        <a href="pet-single.html" class="btn btn-small">Познайомитись</a>
+                    </div>
+                </article>
+
+                <article class="pet-card">
+                    <div class="pet-image">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" alt="Мурка - кішка">
+                        <span class="pet-badge">Готова до адопції</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Мурка</h3>
+                        <div class="pet-meta">
+                            <span class="pet-type">Кішка</span>
+                            <span class="pet-age">1 рік</span>
+                        </div>
+                        <p class="pet-description">Ніжна і граціозна красуня, любить затишок</p>
+                        <a href="pet-single.html" class="btn btn-small">Познайомитись</a>
+                    </div>
+                </article>
+
+                <article class="pet-card">
+                    <div class="pet-image">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" alt="Рекс - пес">
+                        <span class="pet-badge">Готовий до адопції</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Рекс</h3>
+                        <div class="pet-meta">
+                            <span class="pet-type">Пес</span>
+                            <span class="pet-age">5 років</span>
+                        </div>
+                        <p class="pet-description">Спокійний і мудрий компаньйон для сім'ї</p>
+                        <a href="pet-single.html" class="btn btn-small">Познайомитись</a>
+                    </div>
+                </article>
+
+                <article class="pet-card">
+                    <div class="pet-image">
+                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600" alt="Сніжка - кішка">
+                        <span class="pet-badge">Готова до адопції</span>
+                    </div>
+                    <div class="pet-info">
+                        <h3 class="pet-name">Сніжка</h3>
+                        <div class="pet-meta">
+                            <span class="pet-type">Кішка</span>
+                            <span class="pet-age">3 місяці</span>
+                        </div>
+                        <p class="pet-description">Маленьке диво з великим серцем</p>
+                        <a href="pet-single.html" class="btn btn-small">Познайомитись</a>
+                    </div>
+                </article>
+            </div>
+            <div class="section-footer centered">
+                <a href="adopt.html" class="btn btn-large btn-primary">Дивитись всіх</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Stories Section -->
+    <section class="transformations section dark-section">
+        <div class="container">
+            <div class="section-header centered light">
+                <span class="section-label">Історії порятунку</span>
+                <h2 class="section-title">Трансформації, що надихають</h2>
+                <p class="section-description">Кожна історія — це доказ того, що доброта змінює життя</p>
+            </div>
+            <div class="swiper transformation-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="transformation-card">
+                            <div class="transformation-images">
+                                <div class="before-image">
+                                    <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=600" alt="До порятунку">
+                                    <span class="image-label">До</span>
+                                </div>
+                                <div class="after-image">
+                                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Після порятунку">
+                                    <span class="image-label">Після</span>
+                                </div>
+                            </div>
+                            <div class="transformation-text">
+                                <h3>Барбос</h3>
+                                <p>Знайдений на вулиці виснаженим і хворим. Після 3 місяців лікування та турботи перетворився на щасливого улюбленця родини.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="transformation-card">
+                            <div class="transformation-images">
+                                <div class="before-image">
+                                    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=600" alt="До порятунку">
+                                    <span class="image-label">До</span>
+                                </div>
+                                <div class="after-image">
+                                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" alt="Після порятунку">
+                                    <span class="image-label">Після</span>
+                                </div>
+                            </div>
+                            <div class="transformation-text">
+                                <h3>Мурчик</h3>
+                                <p>Покинутий котик з інфекцією. Зараз — здоровий красень, який приносить радість своїй новій сім'ї щодня.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="transformation-card">
+                            <div class="transformation-images">
+                                <div class="before-image">
+                                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600" alt="До порятунку">
+                                    <span class="image-label">До</span>
+                                </div>
+                                <div class="after-image">
+                                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600" alt="Після порятунку">
+                                    <span class="image-label">Після</span>
+                                </div>
+                            </div>
+                            <div class="transformation-text">
+                                <h3>Лесі</h3>
+                                <p>Травмована собака з вулиці стала повноцінним членом сім'ї. Тепер вона обожнює дітей і ніколи не залишає їх сама.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Help Section -->
+    <section class="how-to-help section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Долучитись</span>
+                <h2 class="section-title">Три способи змінити життя тварини</h2>
+            </div>
+            <div class="help-steps">
+                <div class="help-card">
+                    <div class="help-number">1</div>
+                    <div class="help-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M30 45C30 45 15 35 15 25C15 20 18 17 22 17C25 17 28 19 30 22C32 19 35 17 38 17C42 17 45 20 45 25C45 35 30 45 30 45Z" fill="currentColor" opacity="0.2"/>
+                            <ellipse cx="30" cy="38" rx="9" ry="10" fill="currentColor"/>
+                            <ellipse cx="20" cy="25" rx="5" ry="6.5" transform="rotate(-25 20 25)" fill="currentColor"/>
+                            <ellipse cx="40" cy="25" rx="5" ry="6.5" transform="rotate(25 40 25)" fill="currentColor"/>
+                            <ellipse cx="16" cy="32" rx="4.5" ry="6" transform="rotate(-35 16 32)" fill="currentColor"/>
+                            <ellipse cx="44" cy="32" rx="4.5" ry="6" transform="rotate(35 44 32)" fill="currentColor"/>
+                            <circle cx="26" cy="30" r="2" fill="white"/>
+                            <circle cx="34" cy="30" r="2" fill="white"/>
+                        </svg>
+                    </div>
+                    <h3 class="help-title">Всиновити</h3>
+                    <p class="help-text">Подаруй дім і любов тваринці, яка цього потребує. Кожне всиновлення рятує життя.</p>
+                    <a href="adopt.html" class="help-link">Обрати тварину →</a>
+                </div>
+
+                <div class="help-card">
+                    <div class="help-number">2</div>
+                    <div class="help-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M30 50L12 32C8 28 8 22 12 18C16 14 22 14 26 18L30 22L34 18C38 14 44 14 48 18C52 22 52 28 48 32L30 50Z" fill="currentColor"/>
+                            <circle cx="30" cy="28" r="10" fill="white"/>
+                            <text x="30" y="33" font-size="14" fill="currentColor" text-anchor="middle" font-weight="bold">₴</text>
+                        </svg>
+                    </div>
+                    <h3 class="help-title">Підтримати донатом</h3>
+                    <p class="help-text">Зроби донат і допоможи нам рятувати життя, лікувати та годувати тварин.</p>
+                    <a href="donate.html" class="help-link">Зробити донат →</a>
+                </div>
+
+                <div class="help-card">
+                    <div class="help-number">3</div>
+                    <div class="help-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <circle cx="25" cy="18" r="7" fill="currentColor"/>
+                            <circle cx="38" cy="18" r="7" fill="currentColor" opacity="0.7"/>
+                            <path d="M12 48C12 38 17 32 25 32C28 32 30 33 32 35C34 33 36 32 38 32C45 32 50 38 50 48" fill="currentColor"/>
+                            <circle cx="42" cy="42" r="10" fill="white" stroke="currentColor" stroke-width="2"/>
+                            <path d="M37 42L40 45L47 37" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="help-title">Стати волонтером</h3>
+                    <p class="help-text">Приєднуйся до нашої команди добра. Навіть кілька годин на тиждень роблять різницю.</p>
+                    <a href="volunteer.html" class="help-link">Подати заявку →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparency Section -->
+    <section class="transparency section light-section">
+        <div class="container">
+            <div class="transparency-content">
+                <div class="transparency-text">
+                    <span class="section-label">Прозорість</span>
+                    <h2 class="section-title">Чесність — наша цінність</h2>
+                    <p>Кожна гривня йде на лікування, їжу та догляд. Ми публікуємо звіти щомісяця, щоб ви бачили реальний вплив вашої допомоги.</p>
+                    <a href="donate.html" class="btn btn-outline">Переглянути звіти</a>
+                </div>
+                <div class="transparency-stats">
+                    <div class="big-stat">
+                        <span class="big-stat-number" data-count="347">347</span>
+                        <span class="big-stat-label">Тварин врятовано</span>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-number" data-count="89">89</span>
+                            <span class="stat-unit">%</span>
+                            <span class="stat-label">Знайшли дім</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" data-count="1200">1200</span>
+                            <span class="stat-unit">+</span>
+                            <span class="stat-label">Операцій проведено</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" data-count="450">450</span>
+                            <span class="stat-unit">+</span>
+                            <span class="stat-label">Активних волонтерів</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgent Help Section -->
+    <section class="urgent-help section">
+        <div class="container">
+            <div class="urgent-card">
+                <div class="urgent-icon">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                        <path d="M40 10L46 32L69 32L51 45L57 67L40 54L23 67L29 45L11 32L34 32L40 10Z" fill="currentColor"/>
+                        <path d="M40 10L46 32L69 32L51 45L57 67L40 54L23 67L29 45L11 32L34 32L40 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        <circle cx="40" cy="40" r="3" fill="white"/>
+                    </svg>
+                </div>
+                <h2 class="urgent-title">Терміново потрібна допомога</h2>
+                <p class="urgent-text">Зараз у нас 12 тварин на лікуванні. Кожен донат рятує життя. Допоможіть нам надати їм шанс на одужання.</p>
+                <div class="urgent-buttons">
+                    <a href="donate.html" class="btn btn-large btn-primary">Допомогти зараз</a>
+                    <a href="adopt.html" class="btn btn-large btn-outline-light">Дивитись тварин</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Команда</span>
+                <h2 class="section-title">Серця, що рятують</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" alt="Оксана">
+                    </div>
+                    <h3 class="member-name">Оксана</h3>
+                    <p class="member-role">Координаторка притулку</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Андрій">
+                    </div>
+                    <h3 class="member-name">Андрій</h3>
+                    <p class="member-role">Ветеринар</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400" alt="Марія">
+                    </div>
+                    <h3 class="member-name">Марія</h3>
+                    <p class="member-role">Куратор адопцій</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Ігор">
+                    </div>
+                    <h3 class="member-name">Ігор</h3>
+                    <p class="member-role">Фотограф тварин</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section light-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Відгуки</span>
+                <h2 class="section-title">Історії щастя</h2>
+            </div>
+            <div class="swiper testimonials-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">
+                                <svg width="40" height="40" viewBox="0 0 40 40">
+                                    <path d="M10 20 C10 14 12 10 16 10 C18 10 20 12 20 14 C20 16 18 18 16 18 C14 18 12 16 12 14 L12 20 Z M24 20 C24 14 26 10 30 10 C32 10 34 12 34 14 C34 16 32 18 30 18 C28 18 26 16 26 14 L26 20 Z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">Бублик змінив наше життя. Він став справжнім членом родини. Дякуємо команді Добрих Лапок за таку красу!</p>
+                            <div class="testimonial-author">
+                                <div class="author-photo">
+                                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200" alt="Катерина">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">Катерина</p>
+                                    <p class="author-meta">Всиновила Бублика</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">
+                                <svg width="40" height="40" viewBox="0 0 40 40">
+                                    <path d="M10 20 C10 14 12 10 16 10 C18 10 20 12 20 14 C20 16 18 18 16 18 C14 18 12 16 12 14 L12 20 Z M24 20 C24 14 26 10 30 10 C32 10 34 12 34 14 C34 16 32 18 30 18 C28 18 26 16 26 14 L26 20 Z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">Ми всиновили Мурчика рік тому. Це найкраще рішення в нашому житті. Він приносить стільки радості щодня!</p>
+                            <div class="testimonial-author">
+                                <div class="author-photo">
+                                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200" alt="Олексій">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">Олексій</p>
+                                    <p class="author-meta">Всиновив Мурчика</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">
+                                <svg width="40" height="40" viewBox="0 0 40 40">
+                                    <path d="M10 20 C10 14 12 10 16 10 C18 10 20 12 20 14 C20 16 18 18 16 18 C14 18 12 16 12 14 L12 20 Z M24 20 C24 14 26 10 30 10 C32 10 34 12 34 14 C34 16 32 18 30 18 C28 18 26 16 26 14 L26 20 Z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">Волонтерство в Добрих Лапках дало мені сенс. Це неймовірні люди і тварини. Я знайшла тут справжню родину.</p>
+                            <div class="testimonial-author">
+                                <div class="author-photo">
+                                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=200" alt="Тетяна">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">Тетяна</p>
+                                    <p class="author-meta">Волонтерка</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+   <section class="partners-full section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Партнери</span>
+                <h2 class="section-title">Дякуємо за підтримку</h2>
+            </div>
+
+            <div class="partners-grid-large">
+                <div class="partner-card">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <rect x="10" y="30" width="80" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <text x="50" y="55" text-anchor="middle" font-size="16" fill="currentColor">VetClinic</text>
+                    </svg>
+                    <h4>VetClinic Kyiv</h4>
+                    <p>Надають медичні послуги зі знижкою 50%</p>
+                </div>
+
+                <div class="partner-card">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <rect x="10" y="30" width="80" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <text x="50" y="55" text-anchor="middle" font-size="16" fill="currentColor">ZooStore</text>
+                    </svg>
+                    <h4>ZooStore Ukraine</h4>
+                    <p>Постачають корм та аксесуари за оптовими цінами</p>
+                </div>
+
+                <div class="partner-card">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <rect x="10" y="30" width="80" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <text x="50" y="55" text-anchor="middle" font-size="16" fill="currentColor">PetCare</text>
+                    </svg>
+                    <h4>PetCare Foundation</h4>
+                    <p>Фінансова підтримка екстрених операцій</p>
+                </div>
+
+                <div class="partner-card">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <rect x="10" y="30" width="80" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <text x="50" y="55" text-anchor="middle" font-size="16" fill="currentColor">AnimalRescue</text>
+                    </svg>
+                    <h4>Animal Rescue Network</h4>
+                    <p>Співпраця у порятунку тварин</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog section light-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-label">Блог</span>
+                    <h2 class="section-title">Корисне про тварин</h2>
+                </div>
+                <a href="blog.html" class="btn btn-outline">Всі статті</a>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600" alt="Статті про всиновлення">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Всиновлення</span>
+                        <h3 class="blog-title">Як правильно всиновити тваринку</h3>
+                        <p class="blog-excerpt">Покроковий гід для тих, хто вперше вирішив взяти тварину з притулку...</p>
+                        <a href="#" class="blog-link">Читати далі →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=600" alt="Догляд за тваринами">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Догляд</span>
+                        <h3 class="blog-title">Перші тижні вдома: гід для нових власників</h3>
+                        <p class="blog-excerpt">Що потрібно знати, щоб допомогти вашому новому другу адаптуватися...</p>
+                        <a href="#" class="blog-link">Читати далі →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1529257414772-1960b7bea4eb?w=600" alt="Догляд за кішками">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Поради</span>
+                        <h3 class="blog-title">Що варто знати про догляд за кішками</h3>
+                        <p class="blog-excerpt">Експертні рекомендації від наших ветеринарів для турботливих власників...</p>
+                        <a href="#" class="blog-link">Читати далі →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-label">Контакти</span>
+                    <h2 class="section-title">Зв'яжіться з нами</h2>
+                    <p>Маєте питання? Хочете допомогти? Ми завжди раді спілкуванню!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" class="contact-icon">
+                                <path d="M12 2 L12 2 C7 2 3 6 3 11 C3 16 12 22 12 22 C12 22 21 16 21 11 C21 6 17 2 12 2 Z M12 13 C10.3 13 9 11.7 9 10 C9 8.3 10.3 7 12 7 C13.7 7 15 8.3 15 10 C15 11.7 13.7 13 12 13 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <p class="contact-label">Адреса</p>
+                                <p class="contact-value">м. Київ, вул. Доброї Надії, 15</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" class="contact-icon">
+                                <path d="M3 5 L3 19 C3 20 4 21 5 21 L19 21 C20 21 21 20 21 19 L21 5 C21 4 20 3 19 3 L5 3 C4 3 3 4 3 5 Z M3 5 L12 13 L21 5" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <p class="contact-label">Email</p>
+                                <p class="contact-value">info@dobrilapky.org</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" class="contact-icon">
+                                <path d="M3 5 C3 4 4 3 5 3 L9 3 L11 8 L9 9 C9 9 9 12 12 15 C15 18 18 18 18 18 L19 16 L24 18 L24 22 C24 23 23 24 22 24 C10 24 3 17 3 5 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <p class="contact-label">Телефон</p>
+                                <p class="contact-value">+380 67 123 45 67</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <path d="M9 8H6v4h3v12h5V12h3.6l.4-4h-4V6.3c0-1 .2-1.3 1.1-1.3H18V0h-3.8C10.6 0 9 1.6 9 4.6V8z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <h3>Напишіть нам</h3>
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Ваше ім'я" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-input" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-input" placeholder="Телефон">
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" rows="4" placeholder="Ваше повідомлення" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">Відправити</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="index.html" class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" class="logo-icon">
+                            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M15 18 Q20 15 25 18" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="16" cy="16" r="2" fill="currentColor"/>
+                            <circle cx="24" cy="16" r="2" fill="currentColor"/>
+                            <path d="M12 25 Q20 28 28 25" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span>Добрі Лапки</span>
+                    </a>
+                    <p class="footer-text">Рятуємо життя тварин і знаходимо їм справжню любов</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Навігація</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="adopt.html">Всиновити</a></li>
+                        <li><a href="about.html">Про нас</a></li>
+                        <li><a href="volunteer.html">Волонтерам</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Допомога</h4>
+                    <ul class="footer-links">
+                        <li><a href="donate.html">Донати</a></li>
+                        <li><a href="#">Звіти</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Контакти</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Підпишіться</h4>
+                    <p class="footer-text">Отримуйте новини про наших тварин</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Ваш email" required>
+                        <button type="submit" class="newsletter-btn">→</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Добрі Лапки. Всі права захищено.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Політика конфіденційності</a>
+                    <a href="#">Умови використання</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
