@@ -10,8 +10,9 @@ document.addEventListener('DOMContentLoaded', function() {
     
     if (burger && navMenu) {
         burger.addEventListener('click', () => {
-            burger.classList.toggle('active');
+            const isActive = burger.classList.toggle('active');
             navMenu.classList.toggle('active');
+            burger.setAttribute('aria-expanded', isActive);
         });
         
         // Закрити меню при кліку на посилання
@@ -19,6 +20,7 @@ document.addEventListener('DOMContentLoaded', function() {
             link.addEventListener('click', () => {
                 burger.classList.remove('active');
                 navMenu.classList.remove('active');
+                burger.setAttribute('aria-expanded', 'false');
             });
         });
     }
@@ -37,7 +39,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
         
         lastScroll = currentScroll;
-    });
+    }, { passive: true });
     
     // === SWIPER SLIDER (Трансформації) ===
     const transformationSlider = document.querySelector('.transformation-slider');
@@ -46,13 +48,19 @@ document.addEventListener('DOMContentLoaded', function() {
             slidesPerView: 1,
             spaceBetween: 30,
             loop: true,
+            speed: 600,
             autoplay: {
                 delay: 5000,
                 disableOnInteraction: false,
+                pauseOnMouseEnter: true,
             },
             pagination: {
                 el: '.swiper-pagination',
                 clickable: true,
+                dynamicBullets: true,
+            },
+            lazy: {
+                loadPrevNext: true,
             },
             breakpoints: {
                 768: {
@@ -72,13 +80,19 @@ document.addEventListener('DOMContentLoaded', function() {
             slidesPerView: 1,
             spaceBetween: 30,
             loop: true,
+            speed: 600,
             autoplay: {
                 delay: 6000,
                 disableOnInteraction: false,
+                pauseOnMouseEnter: true,
             },
             pagination: {
                 el: '.swiper-pagination',
                 clickable: true,
+                dynamicBullets: true,
+            },
+            lazy: {
+                loadPrevNext: true,
             },
             breakpoints: {
                 768: {

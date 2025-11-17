@@ -3,19 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Притулок Добрі Лапки - рятуємо тварин, знаходимо їм нові домівки. Всинови тваринку або підтримай притулок донатом.">
+    <meta name="description" content="Притулок Добрі Лапки — рятуємо тварин, знаходимо нові домівки, приймаємо донати й волонтерів.">
+    <meta name="keywords" content="притулок для тварин, всиновити собаку, всиновити кота, допомога тваринам, волонтерство, донати для тварин, Київ">
+    <meta name="theme-color" content="#f4a79d">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Добрі Лапки — притулок, що дарує шанс">
+    <meta property="og:description" content="347+ врятованих хвостатих та 89% успішних всиновлень. Долучайся до команди Добрих Лапок.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1200">
+    <meta property="og:locale" content="uk_UA">
+
     <title>Добрі Лапки - Притулок для тварин | Всинови друга</title>
+
+    <!-- Preconnect для швидшого завантаження -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" integrity="sha384-8X0AAQ8faLEn0dFgwYyB9HvuS8bD5m4Z1Y5Om8K5i5iB21lSP6YZmQeF2gFxX1qO" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" integrity="sha384-3vSclnV7vhcTov7p/Zg1fVAsPGPFRW0RvK8mGNWGwddaMg4DiC48z2np8zg21zQn" crossorigin="anonymous">
 </head>
 <body>
 
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Головна навігація">
         <div class="container">
             <a href="index.html" class="logo">
-                <svg width="40" height="40" viewBox="0 0 40 40" class="logo-icon">
+                <svg width="40" height="40" viewBox="0 0 40 40" class="logo-icon" aria-hidden="true" focusable="false">
                     <ellipse cx="20" cy="28" rx="8" ry="9" fill="currentColor"/>
                     <ellipse cx="10" cy="15" rx="4.5" ry="6" transform="rotate(-25 10 15)" fill="currentColor"/>
                     <ellipse cx="30" cy="15" rx="4.5" ry="6" transform="rotate(25 30 15)" fill="currentColor"/>
@@ -24,15 +40,15 @@
                 </svg>
                 <span class="logo-text">Добрі Лапки</span>
             </a>
-            <div class="nav-menu">
+            <div class="nav-menu" id="primary-navigation">
                 <a href="index.html" class="nav-link active">Головна</a>
                 <a href="adopt.html" class="nav-link">Всиновити</a>
                 <a href="about.html" class="nav-link">Про нас</a>
                 <a href="volunteer.html" class="nav-link">Волонтерам</a>
                 <a href="donate.html" class="nav-link">Донати</a>
             </div>
-            <a href="donate.html" class="btn btn-primary">Допомогти</a>
-            <button class="burger" aria-label="Menu">
+            <a href="donate.html" class="btn btn-primary" aria-label="Підтримати притулок донатом">Допомогти</a>
+            <button class="burger" aria-label="Відкрити меню навігації" aria-expanded="false" aria-controls="primary-navigation">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -41,9 +57,9 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section class="hero" aria-label="Головна секція">
         <div class="hero-bg">
-            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1600" alt="Щаслива врятована тваринка" class="hero-image">
+            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1600" alt="Щаслива врятована тваринка в притулку Добрі Лапки" class="hero-image" width="1600" height="900" fetchpriority="high" decoding="async">
             <div class="hero-overlay"></div>
         </div>
         <div class="container hero-content">
@@ -51,24 +67,24 @@
                 <h1 class="hero-title">Кожна лапка<br>заслуговує на дім</h1>
                 <p class="hero-subtitle">Ми рятуємо життя тварин і допомагаємо їм знайти справжню любов</p>
                 <div class="hero-buttons">
-                    <a href="adopt.html" class="btn btn-large btn-primary">Знайти друга</a>
-                    <a href="donate.html" class="btn btn-large btn-secondary">Підтримати</a>
+                    <a href="adopt.html" class="btn btn-large btn-primary" aria-label="Перейти до каталогу тварин для всиновлення">Знайти друга</a>
+                    <a href="donate.html" class="btn btn-large btn-secondary" aria-label="Підтримати притулок фінансово">Підтримати</a>
                 </div>
             </div>
-            <div class="hero-stats">
+            <div class="hero-stats" role="region" aria-label="Поточна статистика притулку">
                 <div class="stat-item">
-                    <span class="stat-number">347+</span>
-                    <span class="stat-label">врятовано</span>
+                    <span class="stat-number" data-count="347" aria-hidden="true">347+</span>
+                    <span class="stat-label">врятованих тварин</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">89%</span>
+                    <span class="stat-number" data-count="89" aria-hidden="true">89%</span>
                     <span class="stat-label">знайшли дім</span>
                 </div>
             </div>
         </div>
         <div class="scroll-indicator">
             <span>Прокрути вниз</span>
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
                 <path d="M12 5L12 19M12 19L7 14M12 19L17 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
         </div>
@@ -89,7 +105,7 @@
                     <div class="mission-features">
                         <div class="feature-item">
                             <div class="feature-icon">
-                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
                                     <ellipse cx="24" cy="34" rx="9" ry="10" fill="currentColor"/>
                                     <ellipse cx="14" cy="20" rx="5" ry="6.5" transform="rotate(-25 14 20)" fill="currentColor"/>
                                     <ellipse cx="34" cy="20" rx="5" ry="6.5" transform="rotate(25 34 20)" fill="currentColor"/>
@@ -104,7 +120,7 @@
                         </div>
                         <div class="feature-item">
                             <div class="feature-icon">
-                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
                                     <path d="M24 42C24 42 8 32 8 20C8 14 12 10 17 10C20 10 22.5 11.5 24 14C25.5 11.5 28 10 31 10C36 10 40 14 40 20C40 32 24 42 24 42Z" fill="currentColor"/>
                                     <path d="M24 42C24 42 8 32 8 20C8 14 12 10 17 10C20 10 22.5 11.5 24 14C25.5 11.5 28 10 31 10C36 10 40 14 40 20C40 32 24 42 24 42Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
                                 </svg>
@@ -116,7 +132,7 @@
                         </div>
                         <div class="feature-item">
                             <div class="feature-icon">
-                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
                                     <rect x="8" y="16" width="32" height="26" rx="3" fill="currentColor"/>
                                     <path d="M16 16V12C16 8 18 6 24 6C30 6 32 8 32 12V16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
                                     <path d="M18 28L22 32L30 24" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -134,10 +150,10 @@
                 </div>
                 <div class="mission-images">
                     <div class="image-card image-card-1">
-                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500" alt="Тварини в притулку">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800" alt="Щасливі тварини в притулку Добрі Лапки" loading="lazy" decoding="async" width="800" height="600">
                     </div>
                     <div class="image-card image-card-2">
-                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500" alt="Догляд за тваринами">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800" alt="Волонтер доглядає за тваринами в притулку" loading="lazy" decoding="async" width="800" height="600">
                     </div>
                 </div>
             </div>
@@ -155,7 +171,7 @@
             <div class="pets-grid">
                 <article class="pet-card">
                     <div class="pet-image">
-                        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Бублик - пес">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Бублик - пес" loading="lazy" decoding="async" width="600" height="420">
                         <span class="pet-badge">Готовий до адопції</span>
                     </div>
                     <div class="pet-info">
@@ -171,7 +187,7 @@
 
                 <article class="pet-card">
                     <div class="pet-image">
-                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" alt="Мурка - кішка">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" alt="Мурка - кішка" loading="lazy" decoding="async" width="600" height="420">
                         <span class="pet-badge">Готова до адопції</span>
                     </div>
                     <div class="pet-info">
@@ -187,7 +203,7 @@
 
                 <article class="pet-card">
                     <div class="pet-image">
-                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" alt="Рекс - пес">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" alt="Рекс - пес" loading="lazy" decoding="async" width="600" height="420">
                         <span class="pet-badge">Готовий до адопції</span>
                     </div>
                     <div class="pet-info">
@@ -203,7 +219,7 @@
 
                 <article class="pet-card">
                     <div class="pet-image">
-                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600" alt="Сніжка - кішка">
+                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600" alt="Сніжка - кішка" loading="lazy" decoding="async" width="600" height="420">
                         <span class="pet-badge">Готова до адопції</span>
                     </div>
                     <div class="pet-info">
@@ -237,11 +253,11 @@
                         <div class="transformation-card">
                             <div class="transformation-images">
                                 <div class="before-image">
-                                    <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=600" alt="До порятунку">
+                                    <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=600" alt="До порятунку" loading="lazy" decoding="async" width="600" height="400">
                                     <span class="image-label">До</span>
                                 </div>
                                 <div class="after-image">
-                                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Після порятунку">
+                                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Після порятунку" loading="lazy" decoding="async" width="600" height="400">
                                     <span class="image-label">Після</span>
                                 </div>
                             </div>
@@ -256,11 +272,11 @@
                         <div class="transformation-card">
                             <div class="transformation-images">
                                 <div class="before-image">
-                                    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=600" alt="До порятунку">
+                                    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=600" alt="До порятунку" loading="lazy" decoding="async" width="600" height="400">
                                     <span class="image-label">До</span>
                                 </div>
                                 <div class="after-image">
-                                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" alt="Після порятунку">
+                                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" alt="Після порятунку" loading="lazy" decoding="async" width="600" height="400">
                                     <span class="image-label">Після</span>
                                 </div>
                             </div>
@@ -275,11 +291,11 @@
                         <div class="transformation-card">
                             <div class="transformation-images">
                                 <div class="before-image">
-                                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600" alt="До порятунку">
+                                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600" alt="До порятунку" loading="lazy" decoding="async" width="600" height="400">
                                     <span class="image-label">До</span>
                                 </div>
                                 <div class="after-image">
-                                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600" alt="Після порятунку">
+                                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600" alt="Після порятунку" loading="lazy" decoding="async" width="600" height="400">
                                     <span class="image-label">Після</span>
                                 </div>
                             </div>
@@ -306,7 +322,7 @@
                 <div class="help-card">
                     <div class="help-number">1</div>
                     <div class="help-icon">
-                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" aria-hidden="true" focusable="false">
                             <path d="M30 45C30 45 15 35 15 25C15 20 18 17 22 17C25 17 28 19 30 22C32 19 35 17 38 17C42 17 45 20 45 25C45 35 30 45 30 45Z" fill="currentColor" opacity="0.2"/>
                             <ellipse cx="30" cy="38" rx="9" ry="10" fill="currentColor"/>
                             <ellipse cx="20" cy="25" rx="5" ry="6.5" transform="rotate(-25 20 25)" fill="currentColor"/>
@@ -325,7 +341,7 @@
                 <div class="help-card">
                     <div class="help-number">2</div>
                     <div class="help-icon">
-                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" aria-hidden="true" focusable="false">
                             <path d="M30 50L12 32C8 28 8 22 12 18C16 14 22 14 26 18L30 22L34 18C38 14 44 14 48 18C52 22 52 28 48 32L30 50Z" fill="currentColor"/>
                             <circle cx="30" cy="28" r="10" fill="white"/>
                             <text x="30" y="33" font-size="14" fill="currentColor" text-anchor="middle" font-weight="bold">₴</text>
@@ -339,7 +355,7 @@
                 <div class="help-card">
                     <div class="help-number">3</div>
                     <div class="help-icon">
-                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" aria-hidden="true" focusable="false">
                             <circle cx="25" cy="18" r="7" fill="currentColor"/>
                             <circle cx="38" cy="18" r="7" fill="currentColor" opacity="0.7"/>
                             <path d="M12 48C12 38 17 32 25 32C28 32 30 33 32 35C34 33 36 32 38 32C45 32 50 38 50 48" fill="currentColor"/>
@@ -397,7 +413,7 @@
         <div class="container">
             <div class="urgent-card">
                 <div class="urgent-icon">
-                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true" focusable="false">
                         <path d="M40 10L46 32L69 32L51 45L57 67L40 54L23 67L29 45L11 32L34 32L40 10Z" fill="currentColor"/>
                         <path d="M40 10L46 32L69 32L51 45L57 67L40 54L23 67L29 45L11 32L34 32L40 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
                         <circle cx="40" cy="40" r="3" fill="white"/>
@@ -423,7 +439,7 @@
             <div class="team-grid">
                 <div class="team-member">
                     <div class="member-photo">
-                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" alt="Оксана">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" alt="Оксана" width="400" height="500" loading="lazy" decoding="async">
                     </div>
                     <h3 class="member-name">Оксана</h3>
                     <p class="member-role">Координаторка притулку</p>
@@ -431,7 +447,7 @@
 
                 <div class="team-member">
                     <div class="member-photo">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Андрій">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Андрій" width="400" height="500" loading="lazy" decoding="async">
                     </div>
                     <h3 class="member-name">Андрій</h3>
                     <p class="member-role">Ветеринар</p>
@@ -439,7 +455,7 @@
 
                 <div class="team-member">
                     <div class="member-photo">
-                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400" alt="Марія">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400" alt="Марія" width="400" height="500" loading="lazy" decoding="async">
                     </div>
                     <h3 class="member-name">Марія</h3>
                     <p class="member-role">Куратор адопцій</p>
@@ -447,7 +463,7 @@
 
                 <div class="team-member">
                     <div class="member-photo">
-                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Ігор">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Ігор" width="400" height="500" loading="lazy" decoding="async">
                     </div>
                     <h3 class="member-name">Ігор</h3>
                     <p class="member-role">Фотограф тварин</p>
@@ -475,7 +491,7 @@
                             <p class="testimonial-text">Бублик змінив наше життя. Він став справжнім членом родини. Дякуємо команді Добрих Лапок за таку красу!</p>
                             <div class="testimonial-author">
                                 <div class="author-photo">
-                                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200" alt="Катерина">
+                                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200" alt="Катерина" width="200" height="200" loading="lazy" decoding="async">
                                 </div>
                                 <div class="author-info">
                                     <p class="author-name">Катерина</p>
@@ -495,7 +511,7 @@
                             <p class="testimonial-text">Ми всиновили Мурчика рік тому. Це найкраще рішення в нашому житті. Він приносить стільки радості щодня!</p>
                             <div class="testimonial-author">
                                 <div class="author-photo">
-                                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200" alt="Олексій">
+                                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200" alt="Олексій" width="200" height="200" loading="lazy" decoding="async">
                                 </div>
                                 <div class="author-info">
                                     <p class="author-name">Олексій</p>
@@ -515,7 +531,7 @@
                             <p class="testimonial-text">Волонтерство в Добрих Лапках дало мені сенс. Це неймовірні люди і тварини. Я знайшла тут справжню родину.</p>
                             <div class="testimonial-author">
                                 <div class="author-photo">
-                                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=200" alt="Тетяна">
+                                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=200" alt="Тетяна" width="200" height="200" loading="lazy" decoding="async">
                                 </div>
                                 <div class="author-info">
                                     <p class="author-name">Тетяна</p>
@@ -591,7 +607,7 @@
             <div class="blog-grid">
                 <article class="blog-card">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600" alt="Статті про всиновлення">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600" alt="Статті про всиновлення" width="600" height="400" loading="lazy" decoding="async">
                     </div>
                     <div class="blog-content">
                         <span class="blog-category">Всиновлення</span>
@@ -603,7 +619,7 @@
 
                 <article class="blog-card">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=600" alt="Догляд за тваринами">
+                        <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=600" alt="Догляд за тваринами" width="600" height="400" loading="lazy" decoding="async">
                     </div>
                     <div class="blog-content">
                         <span class="blog-category">Догляд</span>
@@ -615,7 +631,7 @@
 
                 <article class="blog-card">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1529257414772-1960b7bea4eb?w=600" alt="Догляд за кішками">
+                        <img src="https://images.unsplash.com/photo-1529257414772-1960b7bea4eb?w=600" alt="Догляд за кішками" width="600" height="400" loading="lazy" decoding="async">
                     </div>
                     <div class="blog-content">
                         <span class="blog-category">Поради</span>
